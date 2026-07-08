@@ -1,0 +1,37 @@
+<component name="libraryTable">
+  <library name="angus-activation">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/angus-activation.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/angus-mail.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/FastInfoset.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jakarta.activation-api.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jakarta.annotation-api.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jakarta.mail-api.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jakarta.xml.bind-api.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jakarta.xml.soap-api.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jakarta.xml.ws-api.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jaxb-jxc.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jaxb-xjc.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jaxws-tools.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/mimepull.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/saaj-impl.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/stax2-api.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/streambuffer.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/woodstox-core.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/gmbal-api-only.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/ha-api.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jaxb-core.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jaxb-impl.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jaxws-rt.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/management-api.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/stax-ex.jar!/" />
+      <root url="file://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/plugins" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jakarta.mail-api.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/jaxb-xjc.jar!/" />
+    </SOURCES>
+    <jarDirectory url="file://$USER_HOME$/Downloads/jaxws-ri-4.0.0/jaxws-ri/lib/plugins" recursive="false" />
+  </library>
+</component>
